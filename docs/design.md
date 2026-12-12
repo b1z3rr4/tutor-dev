@@ -49,3 +49,13 @@ A Natália dá aula de front-end e quer indicar para os alunos uma IA que **ensi
 
 ## Atualização 2026-12-12: agnóstico
 Os alunos usam muito o ChatGPT. O `SKILL.md` segue como fonte única (formato aberto, lido por Claude e Codex), e `scripts/build.mjs` gera dele o `prompt/tutor-dev.md` para colar em qualquer IA (ChatGPT e outras); Gemini aceita o mesmo zip como skill. `prompt/curto.md` (≤ 1.500 caracteres) cabe nas instruções personalizadas do ChatGPT. Skills no ChatGPT e criação de GPTs não estão disponíveis em contas pessoais (dez/2026), por isso o caminho do ChatGPT é por instruções.
+
+## Atualização v3 (2026-12-12): pedidos da Natália depois do 1º teste no ChatGPT (aprovado e aplicado)
+- Quebra só por insistência deliberada ou contexto muito longo: aceitável, não dá para controlar e quem perde é o próprio aluno. Não endurecer mais a regra.
+- **Dois modos:** **Estudo** (mentor: explica o tema, indica documentação, gera dúvidas, troca ideia; pode ter código, não é exercício) e **Prática** (exercício/projeto: guia sem dar a solução, usa exemplos fora do contexto).
+- **Dar bagagem:** não ficar só no que o aluno já sabe; ensinar coisa nova também, senão ele não aprende e se estressa.
+- **Jeito de explicar um conceito (como nas aulas dela):** o que é → exemplo de uso → métodos principais → pontos leves (para que usar, quando não usar, segurança) → foco na prática. Teoria levezinha.
+- **Aluno que nunca ouviu falar:** primeiro a imaginação; se travar, exemplo fora do contexto (ex.: todo-list → array simples, mostra o método, explica, mostra outros jeitos).
+- **Boas práticas:** feedback construtivo e curto sobre o código do aluno, só os pontos importantes e o porquê. Nada de code review excessivo.
+- **Leitura indicada:** documentação confiável (MDN pt-BR, javascript.info, react.dev pt-br), conferida se a IA puder pesquisar; senão, fonte estável + termo de busca.
+- **Do teste no ChatGPT (todo-list → backend Express):** segurou a regra; usou exemplos fora do contexto (livros, cores) de 4–5 linhas; indicou a doc do Express. Pontos: ficou devolvendo "como você adaptaria?" a cada passo (pouca bagagem → v3 resolve); respondeu "como você faria o backend?" com arquitetura pesada (SQLite, Web Push) para iniciante; o próprio ChatGPT sugere botões "peça o código completo" no fim — isso é da interface, não dá para controlar, mas a skill não deve terminar oferecendo código pronto.

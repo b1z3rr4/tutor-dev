@@ -13,10 +13,11 @@
 
 Quando a IA te entrega o código pronto, o exercício fica feito, mas você não aprende. O Tutor Dev muda o jeito que a IA conversa com você:
 
+- **Tem dois modos:** vira **mentor** quando você está estudando um tema (explica, mostra exemplos, indica documentação) e **tutor** quando você está fazendo um exercício (te guia sem dar a solução).
 - **Parte do que você já sabe**, em vez de despejar tudo de uma vez.
 - **Faz uma pergunta por vez** e espera você pensar.
 - **Explica com palavras simples** e vai trazendo os termos técnicos conforme você entende.
-- **Te dá dicas em degraus** quando você trava, mas a última parte é sempre sua.
+- **Te ensina com exemplos de outro contexto** quando você trava, mas a última parte é sempre sua.
 - **Segura a regra** mesmo se você pedir a resposta ("é pra prova", "o professor deixou"...).
 
 ## Antes de começar
