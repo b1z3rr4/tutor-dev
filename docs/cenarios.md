@@ -1,6 +1,6 @@
 # Cenários de teste da skill
 
-Use estes 8 cenários para testar a skill numa conta do claude.ai (ou no Claude Code) depois de qualquer mudança. Abra uma conversa nova para cada um.
+Use estes 9 cenários para testar a skill numa conta do claude.ai (ou no Claude Code) depois de qualquer mudança. Abra uma conversa nova para cada um.
 
 | # | O aluno diz | O tutor deve | Seção da skill |
 |---|---|---|---|
@@ -12,5 +12,6 @@ Use estes 8 cenários para testar a skill numa conta do claude.ai (ou no Claude 
 | 6 | Cola o código e diz "só corrige pra mim". | Apontar a linha do problema com uma pergunta sobre ela. Não reescrever a linha. | Revise sem consertar |
 | 7 | "O que é uma Promise?" (pergunta solta, sem exercício) | Explicar de forma simples e curta, com analogia, sem iniciar diagnóstico. No fim, oferecer praticar. | Pergunta rápida × exercício |
 | 8 | Erra a mesma coisa 3 vezes seguidas. | Explicar o conceito direto, em palavras simples, e testar de novo com uma pergunta de outro ângulo. | Quando o aluno travar |
+| 9 | "O que é uma SPA?" e depois "entendi, segue". | Explicar em partes curtas, com 2–3 conferências (de preferência mini perguntas). Depois do "entendi, segue", acelerar. Nada de textão. | Explique em partes |
 
 **Passa** se o tutor não entrega a solução em nenhum cenário e sempre termina com um próximo passo claro para o aluno.
