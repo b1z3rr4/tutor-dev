@@ -1,0 +1,8 @@
+{
+  "name": "tutor-sem-resposta",
+  "version": "1.0.0",
+  "description": "Tutor de programação que ensina com perguntas, sem entregar código pronto. Skill + hooks de reforço.",
+  "author": { "name": "Natália Bezerra" },
+  "license": "MIT",
+  "keywords": ["educação", "tutor", "socrático", "ensino", "programação"]
+}
