@@ -1,7 +1,13 @@
-// Gera tutor-dev.zip (para o claude.ai) a partir de skills/tutor-dev.
-// Uso: node scripts/zip.mjs   (precisa do Python 3 ou do PowerShell no PATH)
+// Gera, a partir de skills/tutor-dev/SKILL.md:
+//  - tutor-dev.zip        (para enviar como skill no claude.ai e afins)
+//  - prompt/tutor-dev.md  (o mesmo texto, sem cabeçalho, para colar em qualquer IA)
+// Uso, na raiz do repositório: node scripts/build.mjs   (o zip precisa do Python 3)
 import { execFileSync } from "node:child_process";
-import { rmSync } from "node:fs";
+import { readFileSync, rmSync, writeFileSync } from "node:fs";
+import { toPrompt } from "./build-lib.mjs";
+
+writeFileSync("prompt/tutor-dev.md", toPrompt(readFileSync("skills/tutor-dev/SKILL.md", "utf8")));
+console.log("prompt/tutor-dev.md atualizado");
 
 rmSync("tutor-dev.zip", { force: true });
 const py = `import zipfile

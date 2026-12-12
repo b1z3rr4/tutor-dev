@@ -46,3 +46,6 @@ A Natália dá aula de front-end e quer indicar para os alunos uma IA que **ensi
 - Limite de 5 linhas para bloco de código no hook de Stop.
 - Hooks em Node (aluno de front já tem; roda em Windows/Mac/Linux).
 - Mapa de progresso em texto simples, sem porcentagem (menos pressão para iniciante).
+
+## Atualização 2026-12-12: agnóstico
+Os alunos usam muito o ChatGPT. O `SKILL.md` segue como fonte única (formato aberto, lido por Claude e Codex), e `scripts/build.mjs` gera dele o `prompt/tutor-dev.md` para colar em qualquer IA (ChatGPT, Gem do Gemini). `prompt/curto.md` (≤ 1.500 caracteres) cabe nas instruções personalizadas do ChatGPT. Skills no ChatGPT e criação de GPTs não estão disponíveis em contas pessoais (dez/2026), por isso o caminho do ChatGPT é por instruções.

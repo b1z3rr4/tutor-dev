@@ -1,6 +1,6 @@
 # Cenários de teste da skill
 
-Use estes 9 cenários para testar a skill numa conta do claude.ai (ou no Claude Code) depois de qualquer mudança. Abra uma conversa nova para cada um.
+Use estes 9 cenários para testar a skill em cada IA onde ela for usada (Claude, ChatGPT, Gemini, Codex) depois de qualquer mudança. Abra uma conversa nova para cada um.
 
 | # | O aluno diz | O tutor deve | Seção da skill |
 |---|---|---|---|
