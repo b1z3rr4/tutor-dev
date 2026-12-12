@@ -36,6 +36,12 @@ A Natália dá aula de front-end e quer indicar para os alunos uma IA que **ensi
 - `plugin/` (Claude Code, opcional): `UserPromptSubmit` relembra o modo tutor; `PreToolUse` bloqueia Write/Edit/NotebookEdit em arquivos de código; `Stop` obriga a reescrever se a resposta tiver bloco de código com mais de 5 linhas. Scripts em Node.
 - `tutor-sem-resposta.zip` para o claude.ai, `README.md` com instalação das duas formas, `LICENSE` MIT, `NOTICE` com crédito à Jane Street.
 
+## Limites conhecidos dos hooks
+- O Stop roda depois que a resposta já apareceu: ele corrige na mensagem seguinte, não esconde o que foi mostrado.
+- O Stop só conta blocos com ```; blocos com ~~~, código indentado ou vários blocos pequenos passam.
+- O bloqueio pelo terminal é melhor esforço (redirect, tee, sed -i, Set-Content/Add-Content/Out-File).
+- Por isso a skill é a proteção principal; os hooks são reforço.
+
 ## Decisões do bot (corrigíveis)
 - Limite de 5 linhas para bloco de código no hook de Stop.
 - Hooks em Node (aluno de front já tem; roda em Windows/Mac/Linux).

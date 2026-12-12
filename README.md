@@ -30,17 +30,19 @@ No Claude Code, a skill vem junto com três hooks que reforçam a regra:
 | Hook | O que faz |
 |---|---|
 | Lembrete (`UserPromptSubmit`) | A cada mensagem do aluno, relembra o Claude de que está em modo tutor. |
-| Bloquear edição (`PreToolUse`) | Impede o Claude de escrever ou editar arquivos de código do aluno. |
-| Revisar resposta (`Stop`) | Se a resposta tiver um bloco de código com mais de 5 linhas, o Claude é obrigado a reescrever sem ele. |
+| Bloquear edição (`PreToolUse`) | Impede o Claude de escrever ou editar arquivos de código do aluno, inclusive pelo terminal (melhor esforço: pega os jeitos mais comuns, como `>`, `tee`, `sed -i` e `Set-Content`). |
+| Revisar resposta (`Stop`) | Se a resposta tiver um bloco de código com mais de 5 linhas, o Claude é avisado e reescreve na mensagem seguinte. O aluno pode chegar a ver o bloco, porque a resposta aparece enquanto é escrita: a proteção principal é a própria skill. |
 
 Instalação (precisa de Node 18 ou mais novo):
 
+Instale **só na pasta de estudo**, para o modo tutor não valer nos seus outros projetos. No terminal, dentro da pasta de estudo:
+
 ```
-/plugin marketplace add b1z3rr4/tutor-sem-resposta
-/plugin install tutor-sem-resposta@tutor-sem-resposta
+claude plugin marketplace add b1z3rr4/tutor-sem-resposta
+claude plugin install tutor-sem-resposta@tutor-sem-resposta --scope project
 ```
 
-Use numa pasta de estudo: o hook de edição bloqueia a escrita em qualquer arquivo de código enquanto o plugin estiver ativo.
+Se instalar sem `--scope project`, o plugin vale para todos os projetos: o lembrete aparece em tudo e o Claude não edita nenhum arquivo de código. Para desligar, use `/plugin` dentro do Claude Code.
 
 ## Plano C: qualquer IA, sem instalar nada
 

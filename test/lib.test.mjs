@@ -48,3 +48,21 @@ test("lastAssistantText aceita content como string", () => {
   const jsonl = JSON.stringify({ type: "assistant", message: { role: "assistant", content: "texto puro" } });
   assert.equal(lastAssistantText(jsonl), "texto puro");
 });
+
+import { bashWritesCodeFile } from "../hooks/lib.mjs";
+
+test("bashWritesCodeFile pega escrita em arquivo de código pelo terminal", () => {
+  assert.equal(bashWritesCodeFile("cat > src/app.js <<EOF\nconsole.log(1)\nEOF"), true);
+  assert.equal(bashWritesCodeFile("echo 'x' >> index.html"), true);
+  assert.equal(bashWritesCodeFile("printf 'a' | tee App.JSX"), true);
+  assert.equal(bashWritesCodeFile("sed -i 's/a/b/' main.ts"), true);
+  assert.equal(bashWritesCodeFile("Set-Content -Path app.js -Value 'x'"), true);
+});
+
+test("bashWritesCodeFile libera comandos que não escrevem código", () => {
+  assert.equal(bashWritesCodeFile("node app.js > saida.txt"), false);
+  assert.equal(bashWritesCodeFile("npm test"), false);
+  assert.equal(bashWritesCodeFile("cat app.js"), false);
+  assert.equal(bashWritesCodeFile(""), false);
+  assert.equal(bashWritesCodeFile(undefined), false);
+});

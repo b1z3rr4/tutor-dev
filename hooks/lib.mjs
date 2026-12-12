@@ -55,3 +55,15 @@ export function lastAssistantText(jsonl) {
   }
   return "";
 }
+
+/** true se o comando de terminal parece escrever num arquivo de código (redirect, tee, sed -i, Set-Content...). Melhor esforço. */
+export function bashWritesCodeFile(command) {
+  if (typeof command !== "string" || command === "") return false;
+  const targets = [];
+  for (const m of command.matchAll(/(?:\d?>>?|\btee(?:\s+-a)?)\s*["']?([^\s"';|&<>]+)/g)) targets.push(m[1]);
+  for (const m of command.matchAll(/\b(?:Set-Content|Add-Content|Out-File)\b(?:\s+-(?:Path|FilePath|LiteralPath))?\s+["']?([^\s"';|&]+)/gi)) targets.push(m[1]);
+  if (/\bsed\s+(?:-\w*\s+)*-i/.test(command)) {
+    for (const token of command.split(/\s+/)) targets.push(token.replace(/^["']|["']$/g, ""));
+  }
+  return targets.some(isCodeFile);
+}
