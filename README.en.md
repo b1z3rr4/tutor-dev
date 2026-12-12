@@ -64,7 +64,7 @@ You only need an account, free is fine, on one of these AIs: **ChatGPT**, **Gemi
 > [!TIP]
 > **Did it work?** In its first reply, the tutor will ask what you're trying to do or what you already know, instead of sending code. If it starts with the finished answer, open a new conversation and try again.
 >
-> **Want it always on in ChatGPT?** Paste [`prompt/curto.en.md`](prompt/curto.en.md) (a short version, under 1,500 characters) into the custom instructions.
+> **Want it always on in ChatGPT?** Paste [`prompt/short.en.md`](prompt/short.en.md) (a short version, under 1,500 characters) into the custom instructions.
 
 ## Tips for studying with it
 
@@ -80,8 +80,8 @@ You only need an account, free is fine, on one of these AIs: **ChatGPT**, **Gemi
 
 ## More
 
-- **Using Codex or Claude Code?** See the [advanced guide](docs/avancado.md) (in Portuguese). In Claude Code, the tutor gets extra guardrails (hooks).
-- **Want to help improve the tutor?** See [CONTRIBUTING](CONTRIBUTING.md) (in Portuguese).
+- **Using Codex or Claude Code?** See the [advanced guide](docs/advanced.md). In Claude Code, the tutor gets extra guardrails (hooks).
+- **Want to help improve the tutor?** See [CONTRIBUTING](CONTRIBUTING.md).
 
 ## License
 

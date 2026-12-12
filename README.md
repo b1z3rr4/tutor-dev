@@ -76,7 +76,7 @@ Você só precisa de uma conta, pode ser grátis, em uma destas IAs: **ChatGPT**
 
 ## Mais
 
-- **Usa Codex ou Claude Code?** Veja o [guia avançado](docs/avancado.md). No Claude Code, o tutor ganha travas extras.
+- **Usa Codex ou Claude Code?** Veja o [guia avançado](docs/advanced.pt-BR.md). No Claude Code, o tutor ganha travas extras.
 - **Quer ajudar a melhorar o tutor?** Veja o [CONTRIBUTING](CONTRIBUTING.md).
 
 ## Licença

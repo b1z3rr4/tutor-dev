@@ -1,4 +1,4 @@
-// UserPromptSubmit: relembra o modo tutor a cada mensagem do aluno.
+// UserPromptSubmit: reminds Claude of tutor mode on every student message.
 const output = {
   hookSpecificOutput: {
     hookEventName: "UserPromptSubmit",

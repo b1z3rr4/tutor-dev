@@ -1,4 +1,4 @@
-// PreToolUse (Write|Edit|MultiEdit|NotebookEdit|Bash|PowerShell): impede o Claude de escrever no código do aluno.
+// PreToolUse (Write|Edit|MultiEdit|NotebookEdit|Bash|PowerShell): keeps Claude from writing to the student's code.
 import { readInput } from "./stdin.mjs";
 import { bashWritesCodeFile, isCodeFile } from "./lib.mjs";
 
@@ -19,5 +19,5 @@ try {
     );
   }
 } catch {
-  // Nunca quebra a sessão.
+  // Never break the session.
 }

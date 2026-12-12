@@ -1,6 +1,6 @@
 # Guia avançado
 
-[← Voltar ao README](../README.md)
+🇧🇷 Português · [🇺🇸 English](advanced.md) · [← Voltar ao README](../README.md)
 
 ## Codex
 
@@ -31,7 +31,7 @@ O `--scope project` faz o tutor valer só nessa pasta. Sem ele, vale para todos 
 
 ## Deixar fixo no ChatGPT
 
-Em vez de colar o texto a cada conversa, dá para colar o [`prompt/curto.md`](../prompt/curto.md) em **Configurações > Personalização > Instruções personalizadas**. Ele passa a valer para **todas** as conversas, então desligue quando não estiver estudando.
+Em vez de colar o texto a cada conversa, dá para colar o [`prompt/short.pt-BR.md`](../prompt/short.pt-BR.md) em **Configurações > Personalização > Instruções personalizadas**. Ele passa a valer para **todas** as conversas, então desligue quando não estiver estudando.
 
 ## Licença
 

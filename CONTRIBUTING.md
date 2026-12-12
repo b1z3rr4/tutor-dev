@@ -1,29 +1,37 @@
-# Contribuindo com o Tutor Dev
+# Contributing to Tutor Dev
 
-Valeu por querer ajudar! Sugestões de melhoria no método, correções e novos cenários de teste são bem-vindos.
+Thanks for wanting to help! Improvements to the teaching method, fixes and new test scenarios are welcome.
 
-## Como o projeto está organizado
+## Project layout
 
-| Arquivo | O que é |
+| File | What it is |
 |---|---|
-| [`skills/tutor-dev/SKILL.md`](skills/tutor-dev/SKILL.md) | A fonte de tudo: o método completo. |
-| [`prompt/tutor-dev.md`](prompt/tutor-dev.md) | Gerado da skill, para colar em qualquer IA. Não edite à mão. |
-| [`prompt/curto.md`](prompt/curto.md) | Resumo para as instruções personalizadas do ChatGPT (até 1.500 caracteres). Escrito à mão. |
-| [`prompt/curto.en.md`](prompt/curto.en.md) | A mesma versão curta, em inglês. Escrita à mão. |
-| [`tutor-dev.zip`](tutor-dev.zip) | A skill empacotada. Gerado. |
-| [`hooks/`](hooks) | Os hooks do Claude Code. |
-| [`docs/cenarios.md`](docs/cenarios.md) | Conversas para testar o tutor em qualquer IA. |
+| [`skills/tutor-dev/SKILL.md`](skills/tutor-dev/SKILL.md) | The source of everything: the full method. |
+| [`prompt/tutor-dev.md`](prompt/tutor-dev.md) | Generated from the skill, to paste into any AI. Don't edit by hand. |
+| [`prompt/short.en.md`](prompt/short.en.md) · [`prompt/short.pt-BR.md`](prompt/short.pt-BR.md) | Short version for ChatGPT custom instructions (up to 1,500 characters). Hand-written. |
+| [`tutor-dev.zip`](tutor-dev.zip) | The packaged skill. Generated. |
+| [`hooks/`](hooks) | Claude Code hooks (reminder, edit blocking, reply review). |
+| [`docs/scenarios.md`](docs/scenarios.md) | Conversations to test the tutor on any AI. |
+| [`docs/design.md`](docs/design.md) | Design decisions and test history. |
 
-- Depois de mudar a skill, rode `node scripts/build.mjs` para atualizar o prompt e o zip.
-- Mudou uma regra importante? Atualize o `prompt/curto.md` e o `prompt/curto.en.md` também. A skill é escrita em inglês (responde no idioma do aluno); o README principal é em português, com o `README.en.md` ao lado.
-- Testes: `node --test test/lib.test.mjs test/build.test.mjs`.
+## Language
 
-## Antes de abrir um pull request
+- **Student-facing files come in Portuguese and English:** `README.md` (main, Portuguese) and `README.en.md`, `docs/advanced.pt-BR.md` and `docs/advanced.md`, `prompt/short.pt-BR.md` and `prompt/short.en.md`.
+- **Everything else is in English:** the skill, code, tests and internal docs.
+- The skill is written in English and **replies in the student's language**.
 
-1. Rode `node scripts/build.mjs` se mudou a skill.
-2. Rode os testes: `node --test test/lib.test.mjs test/build.test.mjs`.
-3. Teste o tutor com as conversas de [`docs/cenarios.md`](docs/cenarios.md) em pelo menos uma IA.
+## Workflow
 
-## Licença
+- After changing the skill, run `node scripts/build.mjs` to update the prompt and the zip.
+- Changed an important rule? Update both short prompts too.
+- Tests: `node --test test/lib.test.mjs test/build.test.mjs`.
 
-Ao contribuir, você concorda que a sua contribuição sai sob a licença MIT do projeto ([`LICENSE`](LICENSE)).
+## Before opening a pull request
+
+1. Run `node scripts/build.mjs` if you changed the skill.
+2. Run the tests: `node --test test/lib.test.mjs test/build.test.mjs`.
+3. Try the tutor with the conversations in [`docs/scenarios.md`](docs/scenarios.md) on at least one AI.
+
+## License
+
+By contributing, you agree that your contribution is released under the project's MIT license ([`LICENSE`](LICENSE)).

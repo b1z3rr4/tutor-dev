@@ -1,4 +1,4 @@
-// Lê o JSON que o Claude Code manda no stdin. Devolve null se não der.
+// Reads the JSON that Claude Code sends on stdin. Returns null if it fails.
 export async function readInput() {
   try {
     let data = "";

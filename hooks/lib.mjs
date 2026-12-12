@@ -1,11 +1,11 @@
-// Funções puras usadas pelos hooks. Sem dependências.
+// Pure functions used by the hooks. No dependencies.
 
 const CODE_EXTENSIONS = new Set([
   "js", "jsx", "ts", "tsx", "mjs", "cjs", "html", "css", "scss", "sass", "less",
   "vue", "svelte", "py", "java", "c", "cpp", "cs", "go", "rb", "php", "kt", "swift",
 ]);
 
-/** true se o caminho aponta para um arquivo de código (extensão, sem diferenciar maiúscula). */
+/** true if the path points to a code file (by extension, case-insensitive). */
 export function isCodeFile(path) {
   if (typeof path !== "string" || path === "") return false;
   const name = path.split(/[\\/]/).pop();
@@ -14,7 +14,7 @@ export function isCodeFile(path) {
   return CODE_EXTENSIONS.has(name.slice(dot + 1).toLowerCase());
 }
 
-/** Número de linhas de conteúdo do maior bloco cercado por ``` (bloco aberto conta até o fim). */
+/** Number of content lines in the longest ``` fenced block (an unclosed block counts to the end). */
 export function longestCodeBlock(text) {
   if (typeof text !== "string") return 0;
   let longest = 0;
@@ -33,7 +33,7 @@ export function longestCodeBlock(text) {
   return longest;
 }
 
-/** Texto da última mensagem do assistente num transcript JSONL do Claude Code ("" se não achar). */
+/** Text of the last assistant message in a Claude Code JSONL transcript ("" if none). */
 export function lastAssistantText(jsonl) {
   if (typeof jsonl !== "string") return "";
   const lines = jsonl.split(/\r?\n/);
@@ -56,7 +56,7 @@ export function lastAssistantText(jsonl) {
   return "";
 }
 
-/** true se o comando de terminal parece escrever num arquivo de código (redirect, tee, sed -i, Set-Content...). Melhor esforço. */
+/** true if the shell command seems to write to a code file (redirect, tee, sed -i, Set-Content...). Best effort. */
 export function bashWritesCodeFile(command) {
   if (typeof command !== "string" || command === "") return false;
   const targets = [];

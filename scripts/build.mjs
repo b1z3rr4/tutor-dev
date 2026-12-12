@@ -1,13 +1,13 @@
-// Gera, a partir de skills/tutor-dev/SKILL.md:
-//  - tutor-dev.zip        (para enviar como skill no claude.ai e afins)
-//  - prompt/tutor-dev.md  (o mesmo texto, sem cabeçalho, para colar em qualquer IA)
-// Uso, na raiz do repositório: node scripts/build.mjs   (o zip precisa do Python 3)
+// Builds, from skills/tutor-dev/SKILL.md:
+//  - tutor-dev.zip        (to upload as a skill to claude.ai and similar)
+//  - prompt/tutor-dev.md  (the same text, without frontmatter, to paste into any AI)
+// Usage, from the repo root: node scripts/build.mjs   (the zip needs Python 3)
 import { execFileSync } from "node:child_process";
 import { readFileSync, rmSync, writeFileSync } from "node:fs";
 import { toPrompt } from "./build-lib.mjs";
 
 writeFileSync("prompt/tutor-dev.md", toPrompt(readFileSync("skills/tutor-dev/SKILL.md", "utf8")));
-console.log("prompt/tutor-dev.md atualizado");
+console.log("prompt/tutor-dev.md updated");
 
 rmSync("tutor-dev.zip", { force: true });
 const py = `import zipfile
@@ -20,5 +20,5 @@ for (const cmd of ["python", "python3", "py"]) {
     process.exit(0);
   } catch {}
 }
-console.error("Instale o Python 3 para gerar o zip.");
+console.error("Install Python 3 to build the zip.");
 process.exit(1);

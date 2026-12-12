@@ -1,8 +1,8 @@
 {
   "name": "tutor-dev",
   "version": "1.0.0",
-  "description": "Tutor de programação que ensina com perguntas, sem entregar código pronto. Skill + hooks de reforço.",
+  "description": "Coding tutor that teaches with questions, without handing over finished code. Skill + reinforcement hooks.",
   "author": { "name": "Natália Bezerra" },
   "license": "MIT",
-  "keywords": ["educação", "tutor", "socrático", "ensino", "programação"]
+  "keywords": ["education", "tutor", "socratic", "teaching", "programming"]
 }

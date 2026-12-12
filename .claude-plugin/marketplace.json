@@ -1,6 +1,6 @@
 {
   "name": "tutor-dev",
-  "description": "Tutor de programação que ensina com perguntas, sem entregar código pronto.",
+  "description": "Coding tutor that teaches with questions, without handing over finished code.",
   "owner": {
     "name": "Natália Bezerra"
   },
@@ -8,7 +8,7 @@
     {
       "name": "tutor-dev",
       "source": "./",
-      "description": "Tutor de programação que ensina com perguntas, sem entregar código pronto."
+      "description": "Coding tutor that teaches with questions, without handing over finished code."
     }
   ]
 }
