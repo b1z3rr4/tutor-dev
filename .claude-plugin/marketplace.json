@@ -1,12 +1,12 @@
 {
-  "name": "tutor-sem-resposta",
+  "name": "tutor-dev",
   "description": "Tutor de programação que ensina com perguntas, sem entregar código pronto.",
   "owner": {
     "name": "Natália Bezerra"
   },
   "plugins": [
     {
-      "name": "tutor-sem-resposta",
+      "name": "tutor-dev",
       "source": "./",
       "description": "Tutor de programação que ensina com perguntas, sem entregar código pronto."
     }

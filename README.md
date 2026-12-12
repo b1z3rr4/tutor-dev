@@ -1,4 +1,4 @@
-# Tutor sem resposta pronta 🧑‍🏫
+# Tutor Dev 🧑‍🏫
 
 Uma skill que transforma o Claude num tutor de programação que **ensina com perguntas e não entrega código pronto**, mesmo se o aluno pedir.
 
@@ -13,10 +13,10 @@ Ela segue o jeito que eu ensino nas minhas aulas:
 
 ## Forma 1: claude.ai (funciona no plano grátis)
 
-1. Baixe o arquivo [`tutor-sem-resposta.zip`](tutor-sem-resposta.zip). Não precisa descompactar.
+1. Baixe o arquivo [`tutor-dev.zip`](tutor-dev.zip). Não precisa descompactar.
 2. Entre em [claude.ai](https://claude.ai).
 3. Em **Configurações**, ligue a **execução de código** (code execution). Sem ela, as skills não aparecem.
-4. Vá em **Customize > Skills**, envie o `tutor-sem-resposta.zip` e confira se ele ficou **ativado**.
+4. Vá em **Customize > Skills**, envie o `tutor-dev.zip` e confira se ele ficou **ativado**.
 5. Abra uma conversa nova e conte o que está estudando, por exemplo:
 
    > Estou fazendo um todo-list em JavaScript e não sei como salvar as tarefas. Meu código está assim: (cole o código)
@@ -38,8 +38,8 @@ Instalação (precisa de Node 18 ou mais novo):
 Instale **só na pasta de estudo**, para o modo tutor não valer nos seus outros projetos. No terminal, dentro da pasta de estudo:
 
 ```
-claude plugin marketplace add b1z3rr4/tutor-sem-resposta
-claude plugin install tutor-sem-resposta@tutor-sem-resposta --scope project
+claude plugin marketplace add b1z3rr4/tutor-dev
+claude plugin install tutor-dev@tutor-dev --scope project
 ```
 
 Se instalar sem `--scope project`, o plugin vale para todos os projetos: o lembrete aparece em tudo e o Claude não edita nenhum arquivo de código. Para desligar, use `/plugin` dentro do Claude Code.

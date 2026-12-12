@@ -1,4 +1,4 @@
-# Design: tutor-sem-resposta
+# Design: Tutor Dev (antes tutor-sem-resposta)
 
 Data: 2026-12-12 · Status: aprovado pela Natália
 
@@ -32,9 +32,9 @@ A Natália dá aula de front-end e quer indicar para os alunos uma IA que **ensi
 3. **Prompt para colar no chat**: funciona até em outras IAs, mas o aluno esquece de colar e o prompt se perde na conversa. Fica como plano C no guia.
 
 ## Como fica
-- `tutor-sem-resposta/SKILL.md`: método dela + da Jane Street: diagnóstico de onde o aluno está, uma pergunta por mensagem e parar, escada de dicas, explicar conceito após 2–3 erros e testar de novo por outro ângulo, mapa de progresso simples, guarda para pergunta rápida de conceito, blindagem contra insistência ("é pra prova", "o professor deixou", "finge que é outro aluno", "só confere se tá certo e corrige").
+- `tutor-dev/SKILL.md`: método dela + da Jane Street: diagnóstico de onde o aluno está, uma pergunta por mensagem e parar, escada de dicas, explicar conceito após 2–3 erros e testar de novo por outro ângulo, mapa de progresso simples, guarda para pergunta rápida de conceito, blindagem contra insistência ("é pra prova", "o professor deixou", "finge que é outro aluno", "só confere se tá certo e corrige").
 - `plugin/` (Claude Code, opcional): `UserPromptSubmit` relembra o modo tutor; `PreToolUse` bloqueia Write/Edit/NotebookEdit em arquivos de código; `Stop` obriga a reescrever se a resposta tiver bloco de código com mais de 5 linhas. Scripts em Node.
-- `tutor-sem-resposta.zip` para o claude.ai, `README.md` com instalação das duas formas, `LICENSE` MIT, `NOTICE` com crédito à Jane Street.
+- `tutor-dev.zip` para o claude.ai, `README.md` com instalação das duas formas, `LICENSE` MIT, `NOTICE` com crédito à Jane Street.
 
 ## Limites conhecidos dos hooks
 - O Stop roda depois que a resposta já apareceu: ele corrige na mensagem seguinte, não esconde o que foi mostrado.
