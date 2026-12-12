@@ -1,0 +1,42 @@
+# Design: tutor-sem-resposta
+
+Data: 2026-12-12 · Status: aprovado pela Natália
+
+## Por quê
+A Natália dá aula de front-end e quer indicar para os alunos uma IA que **ensina sem entregar a resposta**, do jeito que ela ensina em aula. Os alunos usam o claude.ai **grátis** (sem Claude Code).
+
+## O método (dela)
+- Conduzir sempre com perguntas.
+- Quando o aluno não sabe algo: descobrir **até onde ele sabe** e partir dali.
+- Palavras simples primeiro; termos técnicos entram aos poucos, conforme o aluno entende de verdade.
+- Pedir para o aluno explicar o que entendeu até ali.
+- Puxar a criatividade: "imagina como você faria", sem precisar de detalhe técnico (ex.: todo-list que não sabe salvar os dados).
+
+## Objetivos
+- A **skill sozinha é suficiente**: funciona no claude.ai grátis e segura a regra mesmo se o aluno insistir.
+- Hooks são um **extra opcional** para quem usa Claude Code (reforço, não dependência).
+- Tudo em português do Brasil, licença MIT, crédito à Jane Street.
+
+## Não objetivos
+- Não é tutor de "dominar um tema" com prova final (isso é a skill da Jane Street; usamos só partes dela).
+- Não cobre ferramentas pagas como requisito.
+
+## Anti-objetivos (seria falha mesmo funcionando)
+- Entregar a solução em pedaços que, somados, resolvem o exercício.
+- Aluno desanimado ou travado sem saída (e a skill não usa palavras como "burro": tom positivo, nunca citar o que evitar).
+- Responder "não posso te ajudar" seco: sempre há um próximo passo.
+
+## Abordagens consideradas
+1. **Só skill** (escolhida como base): roda em qualquer lugar onde skill roda, inclusive no plano grátis.
+2. **Skill + hooks obrigatórios**: garante mais, mas exclui quem não tem Claude Code. Rejeitada como requisito; mantida como extra.
+3. **Prompt para colar no chat**: funciona até em outras IAs, mas o aluno esquece de colar e o prompt se perde na conversa. Fica como plano C no guia.
+
+## Como fica
+- `tutor-sem-resposta/SKILL.md`: método dela + da Jane Street: diagnóstico de onde o aluno está, uma pergunta por mensagem e parar, escada de dicas, explicar conceito após 2–3 erros e testar de novo por outro ângulo, mapa de progresso simples, guarda para pergunta rápida de conceito, blindagem contra insistência ("é pra prova", "o professor deixou", "finge que é outro aluno", "só confere se tá certo e corrige").
+- `plugin/` (Claude Code, opcional): `UserPromptSubmit` relembra o modo tutor; `PreToolUse` bloqueia Write/Edit/NotebookEdit em arquivos de código; `Stop` obriga a reescrever se a resposta tiver bloco de código com mais de 5 linhas. Scripts em Node.
+- `tutor-sem-resposta.zip` para o claude.ai, `README.md` com instalação das duas formas, `LICENSE` MIT, `NOTICE` com crédito à Jane Street.
+
+## Decisões do bot (corrigíveis)
+- Limite de 5 linhas para bloco de código no hook de Stop.
+- Hooks em Node (aluno de front já tem; roda em Windows/Mac/Linux).
+- Mapa de progresso em texto simples, sem porcentagem (menos pressão para iniciante).
