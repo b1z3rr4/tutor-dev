@@ -1,61 +1,78 @@
 # Tutor Dev 🧑‍🏫
 
-Um tutor de programação que **ensina com perguntas e não entrega código pronto**, mesmo se o aluno pedir.
+Um tutor de programação para usar na IA que você já usa. Ele **não te dá a resposta pronta**: te ajuda a chegar nela com perguntas e dicas, do jeito de uma aula.
 
-Ele segue o jeito que eu ensino nas minhas aulas: descobre até onde o aluno já sabe, faz uma pergunta por vez, começa com palavras simples, explica em partes curtas, pede para o aluno explicar o que entendeu e puxa a imaginação ("como você imagina que faria isso?").
+**Como é conversar com ele:**
 
-## Como usar
+> **Você:** Quero fazer um todo-list mas não sei como salvar as tarefas.
+>
+> **Tutor:** Boa! Antes de falar de código: se você tivesse que guardar essas tarefas pra elas não sumirem quando fechar o navegador, como você imagina que faria?
 
-| Onde você estuda | Como usar |
-|---|---|
-| Claude, Gemini ou Codex | [Instale a skill](#instalar-a-skill) |
-| ChatGPT ou outra IA | [Cole o prompt](#colar-o-prompt) |
-| Claude Code | [Instale o plugin](#claude-code-plugin-com-reforço) (skill + reforço extra) |
+---
 
-### Instalar a skill
+## Onde você usa IA?
 
-Baixe o [`tutor-dev.zip`](tutor-dev.zip) (não precisa descompactar) e envie na sua IA:
+Escolha a sua e siga os passos:
 
-- **Claude** ([claude.ai](https://claude.ai)): ligue a **execução de código** nas configurações, depois vá em **Customize > Skills** e envie o zip.
-- **Gemini** ([gemini.google.com](https://gemini.google.com), no computador): vá em **Skills > Create > Upload** e envie o zip.
-- **Codex**: copie a pasta [`skills/tutor-dev`](skills/tutor-dev) para `.agents/skills/` dentro do projeto de estudo (ou `~/.agents/skills/` para valer em todos). Chame com `$tutor-dev`.
+- [ChatGPT](#chatgpt)
+- [Gemini](#gemini)
+- [Claude](#claude)
+- [Outra IA](#outra-ia)
 
-Depois, abra uma conversa nova e conte o que está estudando:
+---
 
-> Estou fazendo um todo-list em JavaScript e não sei como salvar as tarefas. Meu código está assim: (cole o código)
+## ChatGPT
 
-### Colar o prompt
+1. Abra o arquivo [`prompt/tutor-dev.md`](prompt/tutor-dev.md) e copie todo o texto.
+2. No ChatGPT, abra uma **conversa nova**.
+3. Cole o texto e, na mesma mensagem, conte o que você está estudando.
+4. Envie. Pronto, o tutor começou.
 
-Abra uma conversa nova e cole o conteúdo de [`prompt/tutor-dev.md`](prompt/tutor-dev.md), contando na mesma mensagem o que está estudando.
+Faça isso a cada conversa nova de estudo.
 
-No **ChatGPT**, dá para deixar fixo: cole o [`prompt/curto.md`](prompt/curto.md) em **Configurações > Personalização > Instruções personalizadas**. Ele passa a valer para todas as conversas, então desligue quando não estiver estudando.
+---
 
-> Em conversas muito longas a IA pode esquecer o combinado. Se acontecer, abra uma conversa nova e cole de novo.
+## Gemini
 
-### Claude Code: plugin com reforço
+1. Baixe o arquivo [`tutor-dev.zip`](tutor-dev.zip). Não precisa descompactar.
+2. No computador, entre em [gemini.google.com](https://gemini.google.com).
+3. Vá em **Skills**, clique em **Create** e depois em **Upload**.
+4. Escolha o `tutor-dev.zip`.
+5. Abra uma conversa nova e conte o que você está estudando.
 
-Além da skill, o plugin traz três hooks que reforçam a regra:
+Só precisa fazer isso uma vez. Pelo celular não dá para enviar o arquivo, só usar depois.
 
-- **Lembrete:** a cada mensagem, relembra o Claude de que está em modo tutor.
-- **Bloqueio de edição:** impede o Claude de escrever nos arquivos de código do aluno, inclusive pelo terminal (pega os jeitos mais comuns).
-- **Revisão da resposta:** se vier um bloco de código com mais de 5 linhas, o Claude reescreve na mensagem seguinte.
+---
 
-Precisa de Node 18+. Instale **só na pasta de estudo**, rodando dentro dela:
+## Claude
 
-```
-claude plugin marketplace add b1z3rr4/tutor-dev
-claude plugin install tutor-dev@tutor-dev --scope project
-```
+1. Baixe o arquivo [`tutor-dev.zip`](tutor-dev.zip). Não precisa descompactar.
+2. Entre em [claude.ai](https://claude.ai).
+3. Em **Configurações**, ligue a **execução de código**.
+4. Vá em **Customize > Skills** e envie o `tutor-dev.zip`.
+5. Abra uma conversa nova e conte o que você está estudando.
 
-Sem o `--scope project`, o plugin vale para todos os seus projetos. Para desligar, use `/plugin`.
+Só precisa fazer isso uma vez.
 
-## Para quem quiser mexer
+---
 
-- A fonte de tudo é o [`skills/tutor-dev/SKILL.md`](skills/tutor-dev/SKILL.md). Depois de mudar, rode `node scripts/build.mjs` para atualizar o prompt e o zip.
-- O [`prompt/curto.md`](prompt/curto.md) é escrito à mão: atualize junto se mudar uma regra importante.
-- Testes: `node --test test/lib.test.mjs test/build.test.mjs`.
-- Conversas para testar o tutor em qualquer IA: [`docs/cenarios.md`](docs/cenarios.md).
+## Outra IA
 
-## Licença
+Funciona igual ao ChatGPT:
 
-MIT: pode usar, adaptar e distribuir à vontade ([`LICENSE`](LICENSE)). Algumas ideias vieram do `socratic-tutor` de [janestreet/agent_skills](https://github.com/janestreet/agent_skills), também MIT ([`NOTICE`](NOTICE)).
+1. Copie todo o texto do arquivo [`prompt/tutor-dev.md`](prompt/tutor-dev.md).
+2. Abra uma conversa nova, cole o texto e conte o que você está estudando.
+
+---
+
+## Dicas para estudar com o tutor
+
+- **Mande o seu código** junto com a dúvida. Ele te ajuda a partir do que você já fez.
+- **Tente antes de pedir a próxima dica.** É nessa hora que você aprende.
+- **Ele esqueceu o combinado e começou a dar resposta pronta?** Abra uma conversa nova (e, no ChatGPT ou outra IA, cole o texto de novo).
+
+---
+
+Usa Codex ou Claude Code, ou quer mexer no projeto? Veja o [guia avançado](docs/avancado.md).
+
+Licença MIT: pode usar e adaptar à vontade. Algumas ideias vieram do `socratic-tutor` de [janestreet/agent_skills](https://github.com/janestreet/agent_skills) ([`NOTICE`](NOTICE)).
