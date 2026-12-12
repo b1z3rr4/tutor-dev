@@ -73,6 +73,6 @@ Funciona igual ao ChatGPT:
 
 ---
 
-Usa Codex ou Claude Code, ou quer mexer no projeto? Veja o [guia avançado](docs/avancado.md).
+Usa Codex ou Claude Code? Veja o [guia avançado](docs/avancado.md). Quer ajudar a melhorar o tutor? Veja o [CONTRIBUTING](CONTRIBUTING.md).
 
 Licença MIT: pode usar e adaptar à vontade. Algumas ideias vieram do `socratic-tutor` de [janestreet/agent_skills](https://github.com/janestreet/agent_skills) ([`NOTICE`](NOTICE)).

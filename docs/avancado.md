@@ -33,21 +33,6 @@ O `--scope project` faz o tutor valer só nessa pasta. Sem ele, vale para todos 
 
 Em vez de colar o texto a cada conversa, dá para colar o [`prompt/curto.md`](../prompt/curto.md) em **Configurações > Personalização > Instruções personalizadas**. Ele passa a valer para **todas** as conversas, então desligue quando não estiver estudando.
 
-## Mexer no projeto
-
-| Arquivo | O que é |
-|---|---|
-| [`skills/tutor-dev/SKILL.md`](../skills/tutor-dev/SKILL.md) | A fonte de tudo: o método completo. |
-| [`prompt/tutor-dev.md`](../prompt/tutor-dev.md) | Gerado da skill, para colar em qualquer IA. Não edite à mão. |
-| [`prompt/curto.md`](../prompt/curto.md) | Resumo para as instruções personalizadas do ChatGPT (até 1.500 caracteres). Escrito à mão. |
-| [`tutor-dev.zip`](../tutor-dev.zip) | A skill empacotada. Gerado. |
-| [`hooks/`](../hooks) | Os hooks do Claude Code. |
-| [`docs/cenarios.md`](cenarios.md) | Conversas para testar o tutor em qualquer IA. |
-
-- Depois de mudar a skill, rode `node scripts/build.mjs` para atualizar o prompt e o zip.
-- Mudou uma regra importante? Atualize o `prompt/curto.md` também.
-- Testes: `node --test test/lib.test.mjs test/build.test.mjs`.
-
 ## Licença
 
 MIT ([`LICENSE`](../LICENSE)). Ideias adaptadas do `socratic-tutor` de [janestreet/agent_skills](https://github.com/janestreet/agent_skills), também MIT ([`NOTICE`](../NOTICE)).
