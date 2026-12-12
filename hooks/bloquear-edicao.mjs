@@ -13,7 +13,7 @@ try {
           hookEventName: "PreToolUse",
           permissionDecision: "deny",
           permissionDecisionReason:
-            "O código é do aluno: guie com perguntas em vez de escrever no arquivo.",
+            "The code belongs to the student: guide them with questions instead of writing to the file.",
         },
       }),
     );

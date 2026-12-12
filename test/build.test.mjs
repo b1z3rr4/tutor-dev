@@ -25,3 +25,16 @@ test("prompt/curto.md cabe nas instruções personalizadas (1.500 caracteres)", 
   assert.match(curto, /código pronto/);
   assert.match(curto, /uma pergunta/i);
 });
+
+test("prompt/curto.en.md cabe nas instruções personalizadas (1.500 caracteres)", () => {
+  const curto = readFileSync("prompt/curto.en.md", "utf8").trim();
+  assert.ok(curto.length <= 1500, `tem ${curto.length} caracteres`);
+  assert.match(curto, /finished code/);
+  assert.match(curto, /one question/i);
+});
+
+test("a descrição da skill cabe no limite do claude.ai (200 caracteres) e a skill responde no idioma do aluno", () => {
+  const desc = skill.match(/^description: (.+)$/m)[1].trim();
+  assert.ok(desc.length <= 200, `tem ${desc.length} caracteres`);
+  assert.match(skill, /reply in the student's language/i);
+});

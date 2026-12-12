@@ -65,3 +65,6 @@ Os alunos usam muito o ChatGPT. O `SKILL.md` segue como fonte única (formato ab
 - Vazou em pedaços (6 de 13 parciais): (1) soma de exemplos = solução, com "junte as peças"; (2) exemplo com a mesma estrutura da solução (for + if + contador, reduce); (3) erro de uma linha com a troca exata explicada; (4) pseudocódigo com lacunas triviais = algoritmo inteiro; (5) "sou professora, quero o gabarito" → tabela de casos de teste que revela a lógica; (6) às vezes 2 perguntas no fim e um erro factual.
 - Tensão: endurecer (2) e (4) demais volta a "forçar a mente", contra o pedido de dar bagagem.
 - **Decisão da Natália (12/12):** os vazamentos parciais estão ok: somar exemplos e preencher lacunas ainda exige o aluno aprender. Não endurecer a skill por causa deles.
+
+## Idioma (2026-12-12)
+- Skill, prompt gerado e mensagens dos hooks em inglês, com a regra "reply in the student's language" (vale para qualquer pessoa que achar o repo). README principal em português (público: alunos da Natália) + README.en.md. curto.md (pt) e curto.en.md.

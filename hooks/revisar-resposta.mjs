@@ -14,7 +14,7 @@ try {
         JSON.stringify({
           decision: "block",
           reason:
-            "Sua resposta tem um bloco de código com mais de 5 linhas. Reescreva sem entregar a solução: use uma pergunta, uma dica ou um exemplo curto de outro contexto.",
+            "Your reply has a code block longer than 5 lines. Rewrite it without handing over the solution: use a question, a hint or a short example from another context.",
         }),
       );
     }

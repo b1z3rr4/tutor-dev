@@ -1,5 +1,7 @@
 # Tutor Dev 🧑‍🏫
 
+🇧🇷 Português · [🇺🇸 English](README.en.md)
+
 **Um tutor de programação para a IA que você já usa: ele te ajuda a resolver o exercício com perguntas e dicas, sem te dar a resposta pronta.**
 
 [![Licença: MIT](https://img.shields.io/badge/licen%C3%A7a-MIT-blue.svg)](LICENSE)
